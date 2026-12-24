@@ -1,9 +1,13 @@
 # 冬夜来信 · 3D 粒子圣诞礼物
 
-单文件离线成品，通过 GitHub Pages 发布。
+- 在线体验（微信内可直接打开）：https://lsbdanko.github.io/winter-gift/
+- 单文件离线成品下载：`winter-gift-final.html`（页面内亦有「导出成品」）
+
+## 在线版说明
+
+`index.html` 为轻量在线版，背景音乐 `bgm.mp3`（EXO《첫 눈 (初雪)》）采用流式加载，手机网络下打开更快；
+在在线版中点击「导出成品」会自动把 `bgm.mp3` 收拢为内嵌单文件 HTML。
 
 - 开场：点击 / 触摸 3D 礼物盒或邀请文案区域开盒
 - 终幕：点击 / 触摸圣诞树直接展开「冬夜来信」
-- 背景音乐：EXO《첫 눈 (初雪)》已内嵌于 index.html
-
-发布文件：`index.html`（由 `winter-gift-final.html` 上传）。
+- 背景音乐：EXO《첫 눈 (初雪)》
